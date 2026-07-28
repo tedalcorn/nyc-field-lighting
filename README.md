@@ -1,14 +1,24 @@
-# NYC Soccer-Permitted Athletic Fields — Lighting, Cleanliness & Nearby Shootings
+# NYC Athletic Fields — Lighting, Cleanliness & Nearby Shootings
 
-Interactive map of the 409 NYC athletic fields where soccer is permitted (NYC Parks
-Athletic Facilities dataset), flagged by whether they are lit, and joined to NYPD
-shooting locations, 2021–2025.
+Two cross-linked maps of NYC Parks athletic facilities, flagged by whether they are lit
+and joined to NYPD shooting locations, 2021–2025.
 
-- **Live map:** https://tedalcorn.github.io/nyc-field-lighting/
-- Red ring = 5+ shootings within 1,000 ft (2021–2025).
-- Gold star = NYC Open Play (overnight) fields; violet ring = summer-2026 extended-hours program.
+- **Soccer-permitted fields:** https://tedalcorn.github.io/nyc-field-lighting/
+  409 fields where soccer is permitted; 47 lit (12%).
+- **Basketball courts:** https://tedalcorn.github.io/nyc-field-lighting/courts.html
+  1,435 active courts at 654 park sites; 81 courts lit (6%). Shown as sites, not
+  individual courts, since a playground commonly holds several adjacent courts.
+
+Shared legend:
+- Red ring = 5+ shootings within 1,000 ft (2021–2025). 45 field facilities; 147 court sites.
+- Violet ring = summer-2026 extended-hours program. Gold star (fields tab) = NYC Open Play
+  overnight fields — a soccer-only program, so there is no equivalent on the courts tab.
 - Brown polygon/diamond = parks rated Unacceptable for cleanliness at 2+ Parks Inspection
   Program inspections in the trailing year (inspections Dec 2025–Apr 2026).
+
+**Lighting note:** `field_lighted` is a binary has-fixtures flag, not a schedule. Both maps
+report it as Parks records it. Court sites carry a third state, *partly lit*, where some
+but not all courts at a site have fixtures.
 
 **Shooting data note:** NYPD places ~40% of 2021–25 shooting records at a precinct-level
 fallback coordinate rather than the true address. Those are excluded; only the ~60%
