@@ -3,11 +3,16 @@
 Two cross-linked maps of NYC Parks athletic facilities, flagged by whether they are lit
 and joined to NYPD shooting locations, 2021–2025.
 
-- **Soccer-permitted fields:** https://tedalcorn.github.io/nyc-field-lighting/
+- **Soccer-permitted fields:** https://tedalcorn.org/nyc-field-lighting/fields/
   409 fields where soccer is permitted; 47 lit (12%).
-- **Basketball courts:** https://tedalcorn.github.io/nyc-field-lighting/courts.html
+- **Basketball courts:** https://tedalcorn.org/nyc-field-lighting/courts/
   1,435 active courts at 654 park sites; 81 courts lit (6%). Shown as sites, not
   individual courts, since a playground commonly holds several adjacent courts.
+
+The two maps sit at parallel paths so neither is the privileged one. The site root
+redirects to `/fields/`, and `/courts.html` (where the courts map was first published)
+redirects to `/courts/`, so previously-shared links keep working. `tedalcorn.github.io/
+nyc-field-lighting` also redirects here — `tedalcorn.org` is canonical.
 
 Shared legend:
 - Red ring = 5+ shootings within 1,000 ft (2021–2025). 45 field facilities; 147 court sites.
